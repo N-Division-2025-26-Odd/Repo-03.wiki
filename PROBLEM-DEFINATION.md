@@ -6,4 +6,22 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |-----|---------|-------|---------|--------|-----------|
 |1|What animal would you prefer?|Penguin|Yes|
 |2|What functions should the bit perform?|Waddling locomotion, pecking of head, wing movement and sound imitation||Yes|
-|3|Stylized, friendly, matte finish, soft edges|Stylized, friendly, matte finish, soft edges|Yes|
+|3|What should the penguin look/feel like?|Stylized, friendly, matte finish, soft edges|Yes|
+|4|How tall must it be?|Around 20cm|||Yes|
+|5|How heavy should it be?|Less than 1kg|||Yes|
+|6|How many degrees of freedom (DoF)?|3|||Yes|
+|7|How should it locomote?|Real legged waddling||Yes|
+|8|What is “waddling”?|Alternating lateral weight shift with short forward steps; visual pitching of body||Yes|
+|9|How fast should it move?|Walk speed ≈ 0.05–0.15 m/s|||Yes|
+|10|How long should battery last?|3 hours|||Yes|
+|11|What battery type/voltage?|Rechargeable Li-ion/Li-poly 7.4–3.7 V|Yes|
+|12|How loud can it be when making sound?|Max 60–75 dB|||Yes|
+|13|What sensors are to be used for obstacle/person detection|Ultrasonic|Yes|
+|14|Range for presence detection?|0.5-5m|||Yes|
+|15|What happens when an obstacle is detected?|Stop further movement||Yes|
+|16|How should pecking be implemented?|Small neck actuator with limited stroke and soft stop||Yes|
+|17|How should wing flapping look?|20°–60° sweep per wing with slight asynchronous timing||Yes|
+|18|Is waterproofing required?|Not required|Yes|
+|19|Maximum production cost target?|Less than Rs.5000|||Yes|
+|20|How will sound playback be achieved?|Small amplifier + speaker, preloaded audio files||Yes|
+|21|How does bot maintain its balance while walking?|Passive low centre of gravity|
