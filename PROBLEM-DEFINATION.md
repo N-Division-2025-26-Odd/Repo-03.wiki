@@ -33,3 +33,16 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |2|Number of hours the mechatronic model should run |The machine should work alteast for 3 hours |
 |3|Budget|Machine should be built with minium budget with 5k|
 |4|Materials to be used|Materials used to build must be non toxic and light weight|
+
+* **1.3 identify objectives**
+
+|SLNO|OBJECTIVES|
+|----|----------|
+|1|Machine should be light weight  and plastic in foam|
+|2| Ultrasonic sensors are used in this bot|
+|3|Arduino , ESP32 type of microcontrollers are used.|1. 
+|4|Machine should be user friendly|
+|5|Machine should be portable|
+
+1. **Problem defination version 1.1:-**
+Design a light weight and plastic in foam penguin bot, which contains different types of sensors and microcontrollers . It should be portable and user friendly.
