@@ -59,9 +59,22 @@ Design a light weight and plastic in foam penguin bot, which contains different 
 |5|Machine should be used continously for 3 hours|
 |6|The voltage should be around 7.4 volts|
 
-* **Problem defination version 1.2:-**
+2. **Problem defination version 1.2:-**
 Design a light weight and plastic in foam penguin bot, containing  different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensioned around 12-18 cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4 volts of voltage. The machine bot should have work upto 3 hours. 
 
 * **1.5 Establish Functions **
+
+|SLNO|FUNCTIONS|
+|----|---------|
+|1|Movement of head and legs|
+|2|Flapping of wings and making sound|
+|3|Using limited battery capacity|
+|4|Balanced  using servo motors and controlled motor|
+|5|Bot is controlled using autonomous mode|
+|6|Main function is to mimic the things of movement and making sound|
+|7|It can used through sensor integration, motors and controllers working in mechatronics|
+
+3. **Problem defination version 1.3:-**
+Design a light weight and plastic in foam penguin bot, containing different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensions around 20cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4volts of voltage. The machine bot should have work upto 3 hours. The mechatronic penguin model is designed to autonomously replicate characteristic penguin behaviors such as waddling motion, wing flapping, head pecking, and vocal imitation. It integrates sensors, actuators, and control systems to coordinate these movements and sound responses efficiently within a limited power supply using servo and DC geared motors. The system operates in autonomous mode, utilizing sensor feedback for presence detection and obstacle avoidance. This model serves as an effective educational and research tool for demonstrating the interdisciplinary applications of mechatronics, including motion control, sensor integration, and energy-efficient actuation.
 
 
