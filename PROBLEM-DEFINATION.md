@@ -27,6 +27,7 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |21|How does bot maintain its balance while walking?|Passive low centre of gravity|
 
 * **Basic survey and requirements**
+
 |SLNO|Observation from Surveys|Requirements|
 |----|------------------------|------------|
 |1|Weight of machine |It should be less than 1kg and easy to carry and portable|
