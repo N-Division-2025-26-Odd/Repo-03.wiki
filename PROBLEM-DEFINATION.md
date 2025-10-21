@@ -25,3 +25,11 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |19|Maximum production cost target?|Less than Rs.5000|||Yes|
 |20|How will sound playback be achieved?|Small amplifier + speaker, preloaded audio files||Yes|
 |21|How does bot maintain its balance while walking?|Passive low centre of gravity|
+
+* **Basic survey and requirements**
+|SLNO|Observation from Surveys|Requirements|
+|----|------------------------|------------|
+|1|Weight of machine |It should be less than 1kg and easy to carry and portable|
+|2|Number of hours the mechatronic model should run |The machine should work alteast for 3 hours |
+|3|Budget|Machine should be built with minium budget with 5k|
+|4|Materials to be used|Materials used to build must be non toxic and light weight|
