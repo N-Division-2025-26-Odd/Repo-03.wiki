@@ -1,4 +1,4 @@
-_**1. PROBLEM DEFINATION**_
+_**1.1 PROBLEM DEFINATION**_
 
 Need statement :   A penguin Bot is a bio inspired robot designed to imitate the movement , behavior , and  appeareance of a real penguin . It is usually built using motors, sensors , and a microcontroller to create waddling movement  , wing flapping and sometimes sound or light interactions .
 
@@ -26,7 +26,7 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |20|How will sound playback be achieved?|Small amplifier + speaker, preloaded audio files||Yes|
 |21|How does bot maintain its balance while walking?|Passive low centre of gravity|
 
-* **Basic survey and requirements**
+* **1.2 Basic survey and requirements**
 
 |SLNO|Observation from Surveys|Requirements|
 |----|------------------------|------------|
@@ -62,7 +62,7 @@ Design a light weight and plastic in foam penguin bot, which contains different 
 2. **Problem defination version 1.2:-**
 Design a light weight and plastic in foam penguin bot, containing  different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensioned around 12-18 cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4 volts of voltage. The machine bot should have work upto 3 hours. 
 
-* **1.5 Establish Functions **
+* **1.5 Establish Functions**
 
 |SLNO|FUNCTIONS|
 |----|---------|
