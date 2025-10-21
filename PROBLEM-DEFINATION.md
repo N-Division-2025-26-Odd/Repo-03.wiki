@@ -47,3 +47,21 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 
 1. **Problem defination version 1.1:-**
 Design a light weight and plastic in foam penguin bot, which contains different types of sensors and microcontrollers . It should be portable and user friendly.
+
+* **1.4 Identify constraints**
+
+|SLNO|CPNSTRAINTS|
+|----|-----------|
+|1|Machine should be weighed less than 1 kg|
+|2|Machine is dimesioned around 12-18 cm|
+|3|Budget of the bot should be around 5k|
+|4|The dependent terrain it can be used is flat surface|
+|5|Machine should be used continously for 3 hours|
+|6|The voltage should be around 7.4 volts|
+
+* **Problem defination version 1.2:-**
+Design a light weight and plastic in foam penguin bot, containing  different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensioned around 12-18 cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4 volts of voltage. The machine bot should have work upto 3 hours. 
+
+* **1.5 Establish Functions **
+
+
