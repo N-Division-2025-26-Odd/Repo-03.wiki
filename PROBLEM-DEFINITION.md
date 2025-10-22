@@ -1,4 +1,4 @@
-_**1.1 PROBLEM DEFINATION**_
+## 1.1 PROBLEM DEFINATION
 
 Need statement :   A penguin Bot is a bio inspired robot designed to imitate the movement , behavior , and  appeareance of a real penguin . It is usually built using motors, sensors , and a microcontroller to create waddling movement  , wing flapping and sometimes sound or light interactions .
 
@@ -26,7 +26,7 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |20|How will sound playback be achieved?|Small amplifier + speaker, preloaded audio files||Yes|
 |21|How does bot maintain its balance while walking?|Passive low centre of gravity|
 
-* **1.2 Basic survey and requirements**
+## 1.2 Basic survey and requirements
 
 |SLNO|Observation from Surveys|Requirements|
 |----|------------------------|------------|
@@ -35,7 +35,7 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |3|Budget|Machine should be built with minium budget with 5k|
 |4|Materials to be used|Materials used to build must be non toxic and light weight|
 
-* **1.3 identify objectives**
+## 1.3 identify objectives
 
 |SLNO|OBJECTIVES|
 |----|----------|
@@ -45,10 +45,10 @@ Need statement :   A penguin Bot is a bio inspired robot designed to imitate the
 |4|Machine should be user friendly|
 |5|Machine should be portable|
 
-1. **Problem defination version 1.1:-**
+### 1. **Problem defination version 1.1:-**
 Design a light weight and plastic in foam penguin bot, which contains different types of sensors and microcontrollers . It should be portable and user friendly.
 
-* **1.4 Identify constraints**
+## 1.4 Identify constraints**
 
 |SLNO|CPNSTRAINTS|
 |----|-----------|
@@ -59,10 +59,10 @@ Design a light weight and plastic in foam penguin bot, which contains different 
 |5|Machine should be used continously for 3 hours|
 |6|The voltage should be around 7.4 volts|
 
-2. **Problem defination version 1.2:-**
+### 2. **Problem defination version 1.2:-**
 Design a light weight and plastic in foam penguin bot, containing  different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensioned around 12-18 cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4 volts of voltage. The machine bot should have work upto 3 hours. 
 
-* **1.5 Establish Functions**
+## 1.5 Establish Functions**
 
 |SLNO|FUNCTIONS|
 |----|---------|
@@ -74,7 +74,7 @@ Design a light weight and plastic in foam penguin bot, containing  different typ
 |6|Main function is to mimic the things of movement and making sound|
 |7|It can used through sensor integration, motors and controllers working in mechatronics|
 
-3. **Problem defination version 1.3:-**
+### 3. **Problem defination version 1.3:-**
 Design a light weight and plastic in foam penguin bot, containing different types of sensors and microcontrollers. It should be portable and user friendly. it should be weighed less than 1 kg and dimensions around 20cm and it should cost around 5k. It should be performed on flat surface only. Ensuring that the bot should use upto 7.4volts of voltage. The machine bot should have work upto 3 hours. The mechatronic penguin model is designed to autonomously replicate characteristic penguin behaviors such as waddling motion, wing flapping, head pecking, and vocal imitation. It integrates sensors, actuators, and control systems to coordinate these movements and sound responses efficiently within a limited power supply using servo and DC geared motors. The system operates in autonomous mode, utilizing sensor feedback for presence detection and obstacle avoidance. This model serves as an effective educational and research tool for demonstrating the interdisciplinary applications of mechatronics, including motion control, sensor integration, and energy-efficient actuation.
 
 
