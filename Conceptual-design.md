@@ -15,17 +15,16 @@ Table 1: List of all established functions
 ## 2.2 Function tree
 <img width="1600" height="839" alt="c94cf67d-6f50-45d3-afe6-b23bbcd5293c" src="https://github.com/user-attachments/assets/404dfe34-dd52-4acd-bdb5-22bc320b06b3" />
 
-## 2.3 Functional clustering 
-<img width="1600" height="894" alt="6a82ce0a-d30f-48d5-a9b2-7d1f3a8bc5aa" src="https://github.com/user-attachments/assets/0a3cefe7-60a6-4827-9281-dd943ab4168d" />
 
-## 2.4 Sub systems identified
-1.Locomotion
-2.Head actuation
+## 2.5 Morphological chart 
+<img width="1843" height="618" alt="image" src="https://github.com/user-attachments/assets/9e9279de-75ad-4402-a1da-f3c28b00477b" />
+<img width="1838" height="646" alt="image" src="https://github.com/user-attachments/assets/dc01d619-ac12-4cb3-a2f7-3ff2f00d104d" />
+ad actuation
 3.Wing actuation
 4.Sensing
 5.Audio
 
-## 2.5 Establishing means-Morphological chart 
+## 2.5 Morphological chart 
 <img width="1843" height="618" alt="image" src="https://github.com/user-attachments/assets/9e9279de-75ad-4402-a1da-f3c28b00477b" />
 <img width="1838" height="646" alt="image" src="https://github.com/user-attachments/assets/dc01d619-ac12-4cb3-a2f7-3ff2f00d104d" />
 
