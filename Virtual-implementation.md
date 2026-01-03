@@ -3,4 +3,8 @@
 ![WhatsApp Image 2026-01-03 at 11 02 12 AM](https://github.com/user-attachments/assets/66380bd4-6d79-47d1-99eb-b5ef2629796b)
 ## 6.1.2 TORSO PART
 ![WhatsApp Image 2026-01-03 at 11 03 10 AM](https://github.com/user-attachments/assets/45021398-326f-4652-983e-ba825448d957)
+## 6.1.3 FEET PART
+![WhatsApp Image 2026-01-03 at 11 13 07 AM](https://github.com/user-attachments/assets/f3fa5912-f162-4713-bdfd-607414e355a9)
+## 6.1.4 WHOLE BODY PART
+![WhatsApp Image 2026-01-03 at 11 06 07 AM](https://github.com/user-attachments/assets/45ef2075-b234-4d96-a5f9-c017237b1b3a)
 
