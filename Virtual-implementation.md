@@ -30,9 +30,7 @@
 <img width="1204" height="2084" alt="image" src="https://github.com/user-attachments/assets/fa3b21ba-578d-462d-9628-37a173669513" />
 
 ### BOM sheet
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 |Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty|
 |-- | -- | -- | -- | -- | -- |
 |1 | Leg part 1 | Prajna | Acrylic | 130*15*4mm | 2 |
