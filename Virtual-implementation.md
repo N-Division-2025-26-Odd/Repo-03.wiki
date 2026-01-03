@@ -35,7 +35,7 @@
 |-- | -- | -- | -- | -- | -- |
 |1 | Leg part 1 | Prajna | Acrylic | 130*15*4mm | 2 |
 |2 | Leg part 2 | Sanskrutipriya | Acrylic | 30*15*4mm | 2|
-|3 | Leg part 3 | Laxmi | Acrylic | 30*15*4mm | 2|
+|3 | Leg part 3 | Laxmi | Acrylic | 30 * 15 * 4mm | 2|
 |4 | Leg part 4 | Samarth | Acrylic | 170*15*4mm | 2|
 |5 | Leg part 5 | Saisumanth | Acrylic | 30*15*4mm | 2|
 |6 | Leg part 6 | Prithviraj | sleeve | 200*4*4mm | 1|
