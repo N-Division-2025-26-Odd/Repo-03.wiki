@@ -16,4 +16,8 @@
 ## WING PART 
 <img width="1916" height="904" alt="Screenshot 2026-01-03 112613" src="https://github.com/user-attachments/assets/54be59ee-700c-44a9-a2e6-5145a549f76a" />
 
+## LEG PART
+<img width="1912" height="910" alt="Screenshot 2026-01-03 112910" src="https://github.com/user-attachments/assets/52cdb00d-e19c-45b4-be87-e34ce4a5d104" />
+
+
 
