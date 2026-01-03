@@ -13,4 +13,6 @@
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/6ed17652-2ab5-4507-952a-338cae87c822" />
 ## TORSO PART
 <img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/c4faaa0f-ebbb-4b78-813b-9bae4772c89c" />
+## WING PART
+<img width="1916" height="903" alt="image" src="https://github.com/user-attachments/assets/57a8be35-7fc6-4e20-9c75-3c77a8bc92c7" />
 
