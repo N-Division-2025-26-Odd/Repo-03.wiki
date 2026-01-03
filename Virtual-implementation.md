@@ -12,18 +12,18 @@
 ## HEAD PART
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/6ed17652-2ab5-4507-952a-338cae87c822" />
 
-##  TORSO PART
+## TORSO PART
 
 <img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/c4faaa0f-ebbb-4b78-813b-9bae4772c89c" />
-##  WING PART
+## WING PART
 
 <img width="1916" height="903" alt="image" src="https://github.com/user-attachments/assets/57a8be35-7fc6-4e20-9c75-3c77a8bc92c7" />
-##  LEG PART
+## LEG PART
 
 <img width="1912" height="910" alt="image" src="https://github.com/user-attachments/assets/1370e1f1-775a-459f-9a39-05c96024f530" />
-##   6.2.2 3D Assembly
+## 6.2.2 3D Assembly
 
-##   WHOLE BODY PART
+## WHOLE BODY PART
 
 <img width="1918" height="903" alt="image" src="https://github.com/user-attachments/assets/a236b911-684f-445b-bd30-764fd1f048b8" />
 
