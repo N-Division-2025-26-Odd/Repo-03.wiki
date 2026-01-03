@@ -19,5 +19,9 @@
 ## LEG PART
 <img width="1912" height="910" alt="Screenshot 2026-01-03 112910" src="https://github.com/user-attachments/assets/52cdb00d-e19c-45b4-be87-e34ce4a5d104" />
 
+## TORSO PART
+<img width="1913" height="908" alt="Screenshot 2026-01-03 112443" src="https://github.com/user-attachments/assets/31eba556-f7a2-46e8-a566-6b8f233bb687" />
+
+
 
 
