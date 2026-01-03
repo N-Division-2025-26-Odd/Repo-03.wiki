@@ -11,4 +11,6 @@
 ## 6.2.1 3D Parts
 ## HEAD PART
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/6ed17652-2ab5-4507-952a-338cae87c822" />
+## TORSO PART
+<img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/c4faaa0f-ebbb-4b78-813b-9bae4772c89c" />
 
