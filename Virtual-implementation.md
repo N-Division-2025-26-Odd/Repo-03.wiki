@@ -9,8 +9,10 @@
 ![WhatsApp Image 2026-01-03 at 11 06 07 AM](https://github.com/user-attachments/assets/45ef2075-b234-4d96-a5f9-c017237b1b3a)
 ### 6.2 3D modelling
 ## 6.2.1 3D Parts
+
 ## HEAD PART
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/6ed17652-2ab5-4507-952a-338cae87c822" />
+
 ## WING PART 
 <img width="1916" height="904" alt="Screenshot 2026-01-03 112613" src="https://github.com/user-attachments/assets/54be59ee-700c-44a9-a2e6-5145a549f76a" />
 
