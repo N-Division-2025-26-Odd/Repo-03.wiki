@@ -29,6 +29,29 @@
 ### 6.3 FLOW CHART
 <img width="1204" height="2084" alt="image" src="https://github.com/user-attachments/assets/fa3b21ba-578d-462d-9628-37a173669513" />
 
+### BOM sheet
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty
+-- | -- | -- | -- | -- | --
+1 | Leg part 1 | Prajna | Acrylic | 130*15*4mm | 2
+2 | Leg part 2 | Sanskrutipriya | Acrylic | 30*15*4mm | 2
+3 | Leg part 3 | Laxmi | Acrylic | 30*15*4mm | 2
+4 | Leg part 4 | Samarth | Acrylic | 170*15*4mm | 2
+5 | Leg part 5 | Saisumanth | Acrylic | 30*15*4mm | 2
+6 | Leg part 6 | Prithviraj | sleeve | 200*4*4mm | 1
+7 | Leg part 7 | Prajna | sleeve | 60*8*8mm | 1
+8 | Gears | Sanskrutipriya | acrylic | 30*30*6mm | 2
+9 | washers | Laxmi | Acrylic | 7*7*2mm | 20
+10 | Leg part | Samarth | Screw | 2*20mm | 8
+11 | Leg part | Saisumanth | Nut | 2*4mm | 8
+12 | Leg part | Prithviraj | Sleeve | 4*20mm | 8
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 
