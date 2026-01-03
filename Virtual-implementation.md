@@ -22,6 +22,11 @@
 ## TORSO PART
 <img width="1913" height="908" alt="Screenshot 2026-01-03 112443" src="https://github.com/user-attachments/assets/31eba556-f7a2-46e8-a566-6b8f233bb687" />
 
+## 6.2.2 3D ASSEMBLY
+## WHOLE BODY PART
+<img width="987" height="572" alt="penguin(final)" src="https://github.com/user-attachments/assets/7c21476b-f27a-499d-bd8c-a33e38ba05e5" />
+
+
 
 
 
