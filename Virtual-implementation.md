@@ -26,6 +26,10 @@
 ## WHOLE BODY PART
 <img width="987" height="572" alt="penguin(final)" src="https://github.com/user-attachments/assets/7c21476b-f27a-499d-bd8c-a33e38ba05e5" />
 
+### FLOW CHART
+<img width="1204" height="2084" alt="image" src="https://github.com/user-attachments/assets/fa3b21ba-578d-462d-9628-37a173669513" />
+
+
 
 
 
