@@ -1,1 +1,0 @@
-# 7.1 Motor sizing calculation.
